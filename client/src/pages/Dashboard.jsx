@@ -46,7 +46,7 @@ const sendMessage = async () => {
         content: msg.text,
       }));
 
-    const res = await fetch("https://ai-bot-groq-adil-f4kzldctx-adhilahmmedvv-9826s-projects.vercel.app/api/chat", {
+    const res = await fetch("https://ai-bot-groq-backend.vercel.app/api/chat", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

@@ -8,7 +8,7 @@ dotenv.config();
 const app = express();
 
 const corsOptions = {
-  origin: "http://localhost:5174",
+  origin: ["http://localhost:5174","https://ai-bot-groq-adil-f4kzldctx-adhilahmmedvv-9826s-projects.vercel.app/"],
   methods: ["GET", "POST", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"],
 };
